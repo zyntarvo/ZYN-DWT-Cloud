@@ -29,6 +29,8 @@
 
 The single EXE includes the Windows app and the setup controls for the optional Chrome extension. You can start dictating without downloading voice models. The installer is unsigned. [Check its SHA-256](docs/support.md#verify-the-installer) before running it.
 
+[![The Groq connection panel with a masked example key and the option to remember it for a Windows account](docs/images/02-groq.png)](docs/images/02-groq.png)
+
 ## Shortcuts
 
 | What you want to do | Default shortcut |
@@ -43,10 +45,27 @@ Change either target language in **Translation**. If you assign <kbd>Ctrl</kbd> 
 
 ## Dictation and translation
 
-| Speak into a text field | Translate a message |
-| :--- | :--- |
-| [![Hold to speak and release to insert](docs/images/03-dictation.png)](docs/images/03-dictation.png) | [![Incoming and outgoing text translations](docs/images/07-selected-text.png)](docs/images/07-selected-text.png) |
-| Choose your microphone and languages. Enable grammar correction or use the floating microphone control to dictate with the mouse. | Select text and choose either destination. Review the result, copy it or replace the original in an editable field. |
+### Speak into a text field
+
+[![Hold to speak and release to insert the transcript at the cursor](docs/images/03-dictation.png)](docs/images/03-dictation.png)
+
+### Choose your microphone and languages
+
+[![Dictation settings with microphone selection, keyboard shortcuts, language detection and grammar correction](docs/images/04-dictation-settings.png)](docs/images/04-dictation-settings.png)
+
+### Dictate with the mouse
+
+[![Floating controls next to an editable field before, during and after dictation](docs/images/05-mouse.png)](docs/images/05-mouse.png)
+
+### Set your translation shortcuts
+
+[![English and Russian translation preferences with shortcut keys and floating language buttons](docs/images/06-translation-settings.png)](docs/images/06-translation-settings.png)
+
+### Translate a message and reply
+
+Select text and choose either destination. Review the result, copy it or replace the original in an editable field.
+
+[![An incoming message translated into Russian and a draft reply translated into English](docs/images/07-selected-text.png)](docs/images/07-selected-text.png)
 
 ### Read text inside an image
 
@@ -60,11 +79,26 @@ Draw a rectangle around a sign, document or paused video. Windows recognizes the
 
 1. Open the Chrome profile you want to use. In the Windows app, select **ZYN-WAWE for Chrome**, pick the window and click **Install**. This enables Chrome Developer mode if needed.
 2. The first installation downloads **2.94 GB** of verified models. Repeat setup for other Chrome profiles in the same Windows account. They share one copy.
-3. Refresh YouTube. Click the wave icon next to **CC**, choose a language and voice, then start dubbing. Adjust the original audio and translated voice independently.
+
+[![ZYN-WAWE downloading the shared models and appearing in the Chrome extensions list](docs/images/09-chrome-setup.png)](docs/images/09-chrome-setup.png)
+
+### Start dubbing a video
+
+Refresh YouTube. Click the wave icon next to **CC**, choose a language and voice, then start dubbing. Adjust the original audio and translated voice independently.
 
 [![YouTube dubbing preview showing English to Russian translation, narration and independent volume sliders](docs/images/10-youtube.png)](docs/images/10-youtube.png)
 
-Choose a male or female narrator, use a short sample from the video or provide your own recording. **Use only your own voice or one you have permission to use.** You can import SRT or VTT subtitles. If captions are missing, local speech recognition adds a short delay.
+### Choose a voice
+
+Choose a male or female narrator, use a short sample from the video or provide your own recording. **Use only your own voice or one you have permission to use.**
+
+[![Three voice options showing the built-in narrators, a voice from the video and a personal audio sample](docs/images/11-voice-options.png)](docs/images/11-voice-options.png)
+
+### Watch with or without captions
+
+You can import SRT or VTT subtitles. If captions are missing, local speech recognition adds a short delay.
+
+[![Advanced dubbing settings for subtitle files, automatic startup, speech recognition and audio cache management](docs/images/12-advanced.png)](docs/images/12-advanced.png)
 
 Chrome 138 or later and WebGPU with `shader-f16` are required. Available language pairs depend on Chrome language packs. English to Russian has a local fallback. OmniVoice is intended for personal, non-commercial use.
 
