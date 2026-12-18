@@ -1,0 +1,8 @@
+# ZYN-WAWE dependencies
+
+- [VocoLoco](https://github.com/Magkino/vocoloco_tts/tree/7fa8601b9864005e473e14b41756d6e963211d97) by Magkino. The WebGPU engine, duration estimator, voice pitch, audio postprocessing and unmask schedule are bundled under the [Apache 2.0 license](../vendor/engine/LICENSE). The local voice.js adapts the prompt construction and decoding algorithm for the Chrome extension.
+- [OmniVoice by k2-fsa](https://huggingface.co/k2-fsa/OmniVoice#license) uses CC BY-NC weights. This build is intended for personal non-commercial use. The two sample voices are synthetic OmniVoice outputs. Only use authorized reference audio.
+- [VocoLoco model conversions](https://huggingface.co/Gigsu/vocoloco-onnx/tree/2c301ff95a826f76ec9ff3d93233318f91362bf5) by Gigsu. Weights are split into 32 MiB parts without changing the data. See [the model card](README.md), [notices](NOTICE), [Whisper](LICENSE-whisper), [Qwen](LICENSE-qwen), [Higgs Audio 2](LICENSE-higgs-audio-2) and [Llama 3](LICENSE-llama-3).
+- [Bergamot Translator](https://github.com/browsermt/bergamot-translator), npm @browsermt/bergamot-translator 0.4.9. The local worker and WebAssembly module are provided under [MPL 2.0](Bergamot.txt). The English to Russian model files are from [the BrowserMT model catalog](https://bergamot.s3.amazonaws.com/models/index.json), entry enru. Model files are separate from the software license.
+
+Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved.

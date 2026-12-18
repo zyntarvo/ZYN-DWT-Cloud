@@ -1,0 +1,37 @@
+# Public distribution materials only
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.yml
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/guide.md
+!/docs/support.md
+!/docs/images/
+!/docs/images/*.png
+!/docs/design/
+!/docs/design/*.png
+!/notices/
+!/notices/**
+
+# Local configuration, credentials and release files
+*.exe
+*.zip
+*.dpapi
+*.pem
+*.key
+*.env
+.env*
+*.log
+*.py
+*.cmd
+*.ps1
+*.bat
+*.ts
+*.js
+GITHUB-PUBLISH-GUIDE.md
+settings.json
